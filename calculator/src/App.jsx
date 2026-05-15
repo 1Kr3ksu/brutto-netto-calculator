@@ -9,7 +9,17 @@ function App() {
 
   return (
     <>
-      
+      <div>
+        <h1>Kalkulator wynagrodzeń</h1>
+            <SalaryForm
+        grossAmount={grossAmount}
+        setGrossAmount={setGrossAmount}
+        taxType={taxType}
+        setTaxType={setTaxType}
+        isStudent={isStudent}
+        setIsStudent={setIsStudent}
+      />
+      </div>
     </>
   )
 }
