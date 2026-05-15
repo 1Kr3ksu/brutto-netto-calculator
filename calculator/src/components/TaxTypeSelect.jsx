@@ -9,11 +9,11 @@ function TaxTypeSelect({ value, onChange }) {
           onChange(e.target.value)
         }
       >
-        <option value="scale">
+        <option value="podatkowy">
           Skala podatkowa
         </option>
 
-        <option value="flat">
+        <option value="liniowy">
           Podatek liniowy
         </option>
       </select>

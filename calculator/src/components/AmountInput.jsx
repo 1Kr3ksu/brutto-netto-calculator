@@ -1,4 +1,4 @@
-function AmountInput(value ,onChange){
+function AmountInput({value ,onChange}){
     return(
         <div>
             <label>Kwota brutto</label>

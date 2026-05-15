@@ -1,14 +1,14 @@
 import AmountInput from './AmountInput'
 import TaxTypeSelect from './TaxTypeSelect' 
-import StudentCheckbox from './StudentCheckbox'
+import Under26Checkbox from './Under26Checkbox';
 
-function SalaryForm({
+ function SalaryForm({
   brutto,
   onBruttoChange,
   taxType,
   onTaxTypeChange,
-  isStudent,
-  onIsStudentChange,
+  isUnder26,
+  onIsUnder26Change,
 }) {
   return (
     <form>
@@ -23,10 +23,11 @@ function SalaryForm({
         onChange={onTaxTypeChange}
       />
 
-      <StudentCheckbox
-        checked={isStudent}
-        onChange={onIsStudentChange}
+      <Under26Checkbox
+        checked={isUnder26}
+        onChange={onIsUnder26Change}
       />
     </form>
   );
 }
+export default SalaryForm
